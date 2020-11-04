@@ -30,13 +30,13 @@ Currently, the application is automatically deployed to a service called [Surge]
 
 We use a set of rigorous rules and tests for QA of the code base. This include unit tests and linters. 
 
-**Formatting**
+### Formatting
 This project uses [Prettier](https://prettier.io/docs/en/why-prettier.html) to standardise code formatting. This eliminates the need to discuss style in code review. The rules applied are configured in the [.prettierrc](https://github.com/developmentseed/catalyst-aip/blob/develop/docs/.prettierrc) file. It is recommended to allow your editor to format on save. You can run `yarn format` to apply the formatting rules to all files.
 
-**Linting**
+### Linting
 This project uses [ESLint](https://eslint.org/docs/user-guide/getting-started) for identifying and reporting on patterns found in ECMAScript/JavaScript code, with the goal of making code more consistent and avoiding bugs. The rules applied are configured in the [.eslintrc.js](https://github.com/developmentseed/catalyst-aip/blob/develop/docs/.eslintrc.js) file.
 
 You can run `yarn lint` to check for linting errors in all javascript files, or run `yarn lint:fix` to apply automatic fixes to the code.
 
-**Testing**
+### Testing
 Our testing setup uses [jest](https://jestjs.io/) and [cypress](https://docs.cypress.io/guides/overview/why-cypress.html#In-a-nutshell). You can run the test suits with `yarn test` and `yarn cy:run`, respectively.
