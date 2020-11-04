@@ -1,0 +1,2 @@
+- AIP currently does not support any spatial analysis
+- There are no options to add filters to raster layers. This is a limitation of Mapbox GL.
