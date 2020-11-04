@@ -1,12 +1,23 @@
 
 # Outline
-- Introduction
-- The Platform
-- Development Setup
-- Recommended Reading
-- Configuring the Map
-- Limitations
-- Future Development
+- [Introduction](https://github.com/developmentseed/catalyst-aip/wiki/Home/_edit#introduction)
+- [The Platform](https://github.com/developmentseed/catalyst-aip/wiki/The-Platform)
+- [Recommended Reading](https://github.com/developmentseed/catalyst-aip/wiki/Recommended-Reading)
+- [Development Setup](https://github.com/developmentseed/catalyst-aip/wiki/Development-Setup)
+  - [Setting up locally](https://github.com/developmentseed/catalyst-aip/wiki/Development-Setup#setting-up-locally)
+  - [Deploying](https://github.com/developmentseed/catalyst-aip/wiki/Development-Setup#deploying)
+  - [Quality Assurance](https://github.com/developmentseed/catalyst-aip/wiki/Development-Setup#quality-assurance)
+- [Configuring the Map](https://github.com/developmentseed/catalyst-aip/wiki/Configuring-the-Map)
+  - [Data Sources](https://github.com/developmentseed/catalyst-aip/wiki/Configuring-the-Map#data-sources)
+  - [Components](https://github.com/developmentseed/catalyst-aip/wiki/Configuring-the-Map#components)
+    - [Sources](https://github.com/developmentseed/catalyst-aip/wiki/Configuring-the-Map#sources)
+    - [CSV Data](https://github.com/developmentseed/catalyst-aip/wiki/Configuring-the-Map#csv-data)
+    - [Layers](https://github.com/developmentseed/catalyst-aip/wiki/Configuring-the-Map#layers)
+    - [UI Controls](https://github.com/developmentseed/catalyst-aip/wiki/Configuring-the-Map#ui-controls)
+    - [Subcontrols](https://github.com/developmentseed/catalyst-aip/wiki/Configuring-the-Map#subcontrols)
+    - [Filters](https://github.com/developmentseed/catalyst-aip/wiki/Configuring-the-Map#filters)
+- [Limitations](https://github.com/developmentseed/catalyst-aip/wiki/Limitations)
+- [Future Development](https://github.com/developmentseed/catalyst-aip/wiki/Future-Development)
 
 # Introduction
 
