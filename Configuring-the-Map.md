@@ -96,6 +96,8 @@ Let’s look at the JSON above and inspect each attribute:
 - `type` defines how the layer is rendered. In this case, we are rendering the data as circles.
 - `paint` defined how the circles should be styled. In the above example, we defined the circle color as `#DB93B0`
 
+#### Adding a cluster layer
+Mapbox GL supports clustering point data from a GeoJSON data source. To do this, follow the example in the [Mapbox documentation](https://docs.mapbox.com/mapbox-gl-js/example/cluster/). This can be defined directly in layers.js.
 
 ### UI Controls
 
