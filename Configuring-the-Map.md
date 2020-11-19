@@ -51,7 +51,7 @@ Data sources that we discussed earlier are plugged into AIP [using the](https://
 When defining a new source, it takes  `id`, `tilesetid`, `layer` (source layer). This is defined as a JSON. For example:
 
 
-      {
+        {
           id: 'education',
           layer: 'Education_Facilities-6v7pmw',
           tilesetid: 'iandmuir.922ukwf8',
@@ -116,7 +116,7 @@ Let’s look at how this is defined:
         icon: Public,
         description:
           'Locations of Schools, Doctors, Hospitals and other Health Institutions.',
-        controls: {
+        controls: [
           health: {
             label: 'Health Facilities',
             defaultVisibility: false,
@@ -131,7 +131,7 @@ Let’s look at how this is defined:
             layerIds: ['education'],
             info: '',
           },
-        },
+        ],
       }
 
 
@@ -151,12 +151,12 @@ Let’s look at how this is defined:
 AIP supports a third level of controls through the `subcontrols` key.  To use this see the following example:
 
 
-       controls: {
+       controls: [
           census: {
             label: 'Census',
             info: '',
-            subcontrols: {
-              ['Conventional Households']: {
+            subcontrols: [
+              'Conventional Households': {
                 label: 'Conventional Households',
                 defaultVisibility: false,
                 legend: {
@@ -168,7 +168,7 @@ AIP supports a third level of controls through the `subcontrols` key.  To use th
                 layerIds: ['Conventional Households'],
                 info: '',
               },
-              ['Main Electricity']: {
+              'Main Electricity': {
                 label: 'Main Electricity',
                 defaultVisibility: false,
                 legend: {
@@ -180,8 +180,8 @@ AIP supports a third level of controls through the `subcontrols` key.  To use th
                 layerIds: ['Main Electricity'],
                 info: '',
               }
-           }
-        }
+           ]
+        ]
 
 In the above example, see the use of `subcontrols` which defined all the third level census categories. 
 
