@@ -18,7 +18,7 @@ AIP is developed using Node JS and React. To get started, ensure you have Node J
 - The `.env.example` file is a sample for the environment variable necessary to run the application.
 - `cp .env.example .env.development` to use with `yarn develop`
 - `cp .env.example .env.production` to use with `yarn build` — see the Deploying section.
-
+- Note: You'll need the MAPBOX_ACCESS_TOKEN which is available on https://account.mapbox.com/
 
 4. Start the application
 - `yarn develop`  and visit http://localhost:8000
