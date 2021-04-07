@@ -24,9 +24,7 @@ AIP is developed using Node JS and React. To get started, ensure you have Node J
 - `yarn develop`  and visit http://localhost:8000
 ## Deploying
 
-Currently, the application is automatically deployed to a service called [Surge](https://surge.sh/). Surge is a simple way to publish websites directly with a single command. This is setup using Github Actions. Any commit to the `main` branch will deploy the application.
-
-To configure a custom domain with surge.sh, follow the [guidelines from them here](https://surge.sh/help/adding-a-custom-domain). This will require an update to Github Secrets called `SURGE_DOMAIN`. You can [update it here](https://github.com/developmentseed/catalyst-aip/settings/secrets/actions).
+Currently, the application is automatically deployed to a service called [Vercel](https://vercel.com/). Vercel is a simple way to publish websites directly with a single command or in a CI/CD flow.
 
 ## Quality Assurance
 
