@@ -22,6 +22,7 @@ AIP is developed using Node JS and React. To get started, ensure you have Node J
 
 4. Start the application
 - `yarn develop`  and visit http://localhost:8000
+- Use `git pull origin develop` and `git push origin develop` to pull latest version and push updates.
 ## Deploying
 
 Currently, the application is automatically deployed to a service called [Vercel](https://vercel.com/). Vercel is a simple way to publish websites directly with a single command or in a CI/CD flow.
