@@ -5,7 +5,7 @@ AIP is developed using Node JS and React. To get started, ensure you have Node J
 
 1. Setup nvm and Node
 - Setup nvm, follow the [guide here](https://github.com/nvm-sh/nvm/blob/master/README.md)
-- Clone this repo `git clone https://github.com/developmentseed/catalyst-aip.git`
+- Clone this repo `git clone https://github.com/developmentseed/catalyst-aip.git`. Do not use the URL provided by clicking the green Code button then selecting HTTPS link under the Clone menu (aka standard git clone link).
 - Change directory into the repo. `cd catalyst-aip`
 - Setup the appropriate node version by running `nvm install`
 
